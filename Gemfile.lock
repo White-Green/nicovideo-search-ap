@@ -34,8 +34,8 @@ PLATFORMS
   x86_64-linux
 
 DEPENDENCIES
-  dry-struct
-  dry-types
+  dry-struct (= 1.8.1)
+  dry-types (= 1.9.2)
 
 CHECKSUMS
   bigdecimal (4.1.4) sha256=786b23cdc1f7d300c68400d618781cf8c812a5eceb657e7792774569a8cae593
